@@ -1,0 +1,12 @@
+{
+  "title": "Tournaments with large Slater index on 16 to 29 players",
+  "upload_type": "dataset",
+  "creators": [
+    {"name": "Gunananthan, Dava Xi"}
+  ],
+  "description": "Ten tournaments given as 0/1 adjacency matrices, one per file. File nN_iK.txt is a tournament on N players with Slater index K.",
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {"relation": "references", "identifier": "10.1007/s10479-009-0648-7", "scheme": "doi"}
+  ]
+}
